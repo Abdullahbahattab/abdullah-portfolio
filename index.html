@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="المعرض المهني لعبدالله أحمد باحطاب، طالب تقنية المعلومات في جامعة العرب.">
+  <title>عبدالله باحطاب</title>
+  <!-- Bootstrap CSS المحلي: شبكة الصفحة والأزرار وعناصر Bootstrap -->
+  <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+  <!-- تنسيقات المشروع الخاصة: الألوان والتخطيط والتجاوب -->
+  <link href="style.css?v=7" rel="stylesheet">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home" data-i18n="brand">عبدالله باحطاب</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="فتح القائمة"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#about" data-i18n="navAbout">نبذة عني</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills" data-i18n="navSkills">المهارات</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="navProjects">المشاريع</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navContact">تواصل معي</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <button class="btn btn-sm lang-btn" id="languageToggle" type="button" aria-label="Switch language">English</button>
+          <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر"><span id="themeIcon">☾</span></button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- القسم الرئيسي: الاسم والتعريف المختصر -->
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="eyebrow" data-i18n="heroEyebrow">طالب تقنية معلومات · جامعة العرب</span>
+          <h1><span data-i18n="heroHello">مرحبًا، أنا</span><br><strong data-i18n="fullName">عبدالله أحمد باحطاب</strong></h1>
+          <p class="hero-text" data-i18n="heroText">طالب تقنية معلومات في جامعة العرب، مهتم بتطوير واجهات الويب وتصميم تجارب استخدام واضحة. أعمل على تنمية مهاراتي من خلال مشاريع تطبيقية باستخدام HTML وCSS وJavaScript.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary-custom" href="#projects" data-i18n="seeWork">تصفح الأعمال</a>
+            <a class="btn btn-outline-custom" href="#contact" data-i18n="contactMe">تواصل معي</a>
+          </div>
+          <div class="hero-meta"><span class="meta-dot"></span><span data-i18n="studentStatus">طالب مستوى ثالث · العمر 22 عامًا</span></div>
+        </div>
+        <div class="hero-art">
+          <div class="art-circle circle-one"></div><div class="art-circle circle-two"></div>
+          <div class="portrait-frame"><img src="assets/images/abdullah-profile.jpg" alt="Abdullah Ahmed Bahtab"></div>
+          <div class="floating-tag tag-top">HTML · CSS</div><div class="floating-tag tag-bottom">JavaScript</div>
+        </div>
+      </div>
+      <div class="hero-bottom-shape"></div>
+    </section>
+
+    <!-- نبذة الطالب ومعلوماته الدراسية -->
+    <section class="section-pad" id="about">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker" data-i18n="aboutKicker">تعرف عليّ</span><h2 data-i18n="aboutTitle">نبذة عني</h2></div>
+        <p class="about-copy" data-i18n="aboutText">أنا عبدالله أحمد باحطاب، طالب تقنية معلومات في جامعة العرب بالمستوى الثالث. أهتم بتطوير الويب وبناء واجهات سهلة الاستخدام، وأسعى إلى توسيع معرفتي التقنية عبر التعلم والممارسة المستمرة.</p>
+        <div class="about-facts row g-3">
+          <div class="col-6 col-md-4"><div class="fact-card skill-card"><span class="fact-icon skill-symbol">⌘</span><h3 data-i18n="factMajor">تقنية معلومات</h3></div></div>
+          <div class="col-6 col-md-4"><div class="fact-card skill-card"><span class="fact-icon skill-symbol">▤</span><h3 data-i18n="factUniversity">جامعة العرب</h3></div></div>
+          <div class="col-12 col-md-4"><div class="fact-card skill-card"><span class="fact-icon skill-symbol">✦</span><h3 data-i18n="factLevel">المستوى الثالث</h3></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- المهارات والتقنيات التي يتعلمها الطالب -->
+    <section class="section-pad section-tinted" id="skills">
+      <div class="container">
+        <div class="section-heading text-center"><span class="section-kicker" data-i18n="skillsKicker">ما أتعلمه</span><h2 data-i18n="skillsTitle">المهارات التقنية</h2><p data-i18n="skillsLead">تقنيات أستخدمها في بناء صفحات الويب التفاعلية والمتجاوبة.</p></div>
+        <div class="row g-3 skill-grid">
+          <div class="col-6 col-lg-3"><div class="skill-card"><span class="skill-symbol">5</span><h3>HTML5</h3><p data-i18n="skillHtml">هيكلة صفحات الويب</p></div></div>
+          <div class="col-6 col-lg-3"><div class="skill-card"><span class="skill-symbol">✿</span><h3>CSS3</h3><p data-i18n="skillCss">تنسيق وتصميم الواجهات</p></div></div>
+          <div class="col-6 col-lg-3"><div class="skill-card"><span class="skill-symbol">JS</span><h3>JavaScript</h3><p data-i18n="skillJs">إضافة التفاعل للصفحات</p></div></div>
+          <div class="col-6 col-lg-3"><div class="skill-card"><span class="skill-symbol">B</span><h3>Bootstrap 5</h3><p data-i18n="skillBootstrap">تصميم متجاوب للشاشات</p></div></div>
+          <div class="col-6 col-lg-3"><div class="skill-card"><span class="skill-symbol">jQ</span><h3>jQuery</h3><p data-i18n="skillJquery">تبسيط التفاعل مع الصفحة</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- معرض المشاريع: تُضاف بطاقات المشاريع لاحقًا من ملف JavaScript -->
+    <section class="section-pad" id="projects">
+      <div class="container">
+        <div class="section-heading"><span class="section-kicker" data-i18n="projectsKicker">أعمالي</span><h2 data-i18n="projectsTitle">المشاريع</h2></div>
+        <div class="filter-row" role="group" aria-label="Project filters">
+          <button class="filter-btn active" data-filter="all" data-i18n="filterAll">الكل</button>
+          <button class="filter-btn" data-filter="web" data-i18n="filterWeb">تطوير ويب</button>
+          <button class="filter-btn" data-filter="design" data-i18n="filterDesign">تصميم واجهات</button>
+          <button class="filter-btn" data-filter="other" data-i18n="filterOther">أخرى</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- بيانات التواصل -->
+    <section class="section-pad section-tinted" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-copy">
+          <span class="section-kicker" data-i18n="contactKicker">يسعدني تواصلك</span>
+          <h2 data-i18n="contactTitle">خلّنا نتواصل</h2>
+          <p data-i18n="contactLead">لديك استفسار أو فرصة تعاون؟ أرسل لي رسالة وسأكون سعيدًا بالرد.</p>
+          <div class="contact-details">
+            <a href="mailto:abo.ahmed.m.bahattab@jmail.com">abo.ahmed.m.bahattab@jmail.com</a><a href="tel:+967776979820" dir="ltr">776979820</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="mb-3"><label for="name" class="form-label" data-i18n="nameLabel">الاسم</label><input class="form-control" id="name" name="name" type="text" data-i18n-placeholder="namePlaceholder" placeholder="اسمك الكامل" required minlength="2"><div class="invalid-feedback" data-i18n="nameError">يرجى إدخال اسم صحيح (حرفان على الأقل).</div></div>
+          <div class="mb-3"><label for="email" class="form-label" data-i18n="emailLabel">البريد الإلكتروني</label><input class="form-control" id="email" name="email" type="email" data-i18n-placeholder="emailPlaceholder" placeholder="name@example.com" required><div class="invalid-feedback" data-i18n="emailError">يرجى إدخال بريد إلكتروني صحيح.</div></div>
+          <div class="mb-3"><label for="message" class="form-label" data-i18n="messageLabel">الرسالة</label><textarea class="form-control" id="message" name="message" rows="4" data-i18n-placeholder="messagePlaceholder" placeholder="اكتب رسالتك هنا..." required minlength="10"></textarea><div class="invalid-feedback" data-i18n="messageError">اكتب رسالة لا تقل عن 10 أحرف.</div></div>
+          <button class="btn btn-primary-custom w-100" type="submit" data-i18n="sendMessage">إرسال الرسالة</button>
+          <div class="form-success" id="formSuccess" role="status" data-i18n="formSuccess">سيتم فتح تطبيق البريد لإكمال الإرسال.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- jQuery المحلي: تشغيل تفاعلات الموقع وتحديث العناصر -->
+  <script src="assets/js/jquery-4.1.0.min.js"></script>
+  <!-- Bootstrap JavaScript المحلي: القائمة المتنقلة والنوافذ المنبثقة -->
+  <script src="assets/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript الخاص بالموقع: اللغة والثيم والتصفية والتحقق من النموذج -->
+  <script src="script.js?v=8"></script>
+</body>
+</html>
+
