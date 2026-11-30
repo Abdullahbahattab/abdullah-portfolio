@@ -41,6 +41,11 @@ a { color: var(--accent); }
 .lang-btn { padding: 6px 14px; }
 .theme-toggle { width: 40px; }
 
+/* أزرار اللغة والمظهر خارج قائمة Bootstrap المنسدلة لتبقى ظاهرة على الجوال */
+.nav-controls { flex: 0 0 auto; }
+.menu-icon { display: grid; gap: 4px; width: 20px; }
+.menu-icon span { display: block; height: 2px; border-radius: 2px; background: currentColor; }
+
 /* المقدمة وبطاقة الصورة الرمزية */
 .hero { position: relative; overflow: hidden; background: var(--accent-soft); }
 .hero-inner {
@@ -141,7 +146,7 @@ body.dark {
   --shadow: 0 14px 36px rgba(0, 0, 0, .25);
 }
 body.dark .site-nav, body.dark .section-tinted { background: #1a292b; }
-body.dark .navbar-toggler-icon { filter: invert(1); }
+body.dark .menu-toggle { color: var(--accent); }
 body.dark .btn-primary-custom { border-color: #a6ded1; background: #a6ded1; color: #102e30; }
 body.dark .btn-primary-custom:hover { border-color: #a6ded1; background: transparent; color: #a6ded1; }
 body.dark .btn-outline-custom:hover { border-color: #a6ded1; background: #a6ded1; color: #102e30; }
@@ -151,7 +156,12 @@ body.dark .form-control::placeholder { color: #b4c3c0; }
 body.dark .form-success { background: #183a29; color: #b8ebc9; }
 
 /* ترتيب العناصر للشاشات الصغيرة */
-@media (max-width: 767.98px) {
+@media (max-width: 991.98px) {
+  .site-nav .navbar-toggler { display: grid !important; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 10px; color: var(--accent); background: var(--surface); }
+  .site-nav .navbar-toggler:focus { box-shadow: 0 0 0 .2rem rgba(20, 83, 90, .18); }
+  .navbar-brand { font-size: 1rem; }
+  .lang-btn { padding: 4px 9px; }
+  .theme-toggle { width: 36px; min-height: 36px; }
   .hero-inner { grid-template-columns: 1fr; gap: 8px; min-height: auto; padding: 48px 12px 60px; text-align: start; }
   .hero-copy { text-align: start; }
   .hero-actions, .hero-meta { justify-content: flex-start; }
