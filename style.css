@@ -156,9 +156,12 @@ body.dark .form-control::placeholder { color: #b4c3c0; }
 body.dark .form-success { background: #183a29; color: #b8ebc9; }
 
 /* ترتيب العناصر للشاشات الصغيرة */
-@media (max-width: 991.98px) {
+@media (max-width: 1199.98px) {
   .site-nav .navbar-toggler { display: grid !important; width: 40px; height: 40px; flex: 0 0 40px; place-items: center; padding: 0; border: 1px solid var(--line); border-radius: 10px; color: var(--accent); background: var(--surface); }
   .site-nav .navbar-toggler:focus { box-shadow: 0 0 0 .2rem rgba(20, 83, 90, .18); }
+}
+
+@media (max-width: 991.98px) {
   .navbar-brand { font-size: 1rem; }
   .lang-btn { padding: 4px 9px; }
   .theme-toggle { width: 36px; min-height: 36px; }
