@@ -8,13 +8,13 @@
   <!-- Bootstrap CSS المحلي: شبكة الصفحة والأزرار وعناصر Bootstrap -->
   <link href="assets/css/bootstrap.min.css" rel="stylesheet">
   <!-- تنسيقات المشروع الخاصة: الألوان والتخطيط والتجاوب -->
-  <link href="style.css?v=7" rel="stylesheet">
+  <link href="style.css?v=8" rel="stylesheet">
 </head>
 <body>
   <nav class="navbar navbar-expand-lg sticky-top site-nav">
     <div class="container">
       <a class="navbar-brand fw-bold" href="#home" data-i18n="brand">عبدالله باحطاب</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="فتح القائمة"><span class="navbar-toggler-icon"></span></button>
+      <button class="navbar-toggler menu-toggle" type="button" aria-label="فتح القائمة" aria-controls="mainNav" aria-expanded="false"><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span></button>
       <div class="collapse navbar-collapse" id="mainNav">
         <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
           <li class="nav-item"><a class="nav-link" href="#about" data-i18n="navAbout">نبذة عني</a></li>
@@ -22,10 +22,11 @@
           <li class="nav-item"><a class="nav-link" href="#projects" data-i18n="navProjects">المشاريع</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navContact">تواصل معي</a></li>
         </ul>
-        <div class="d-flex align-items-center gap-2">
-          <button class="btn btn-sm lang-btn" id="languageToggle" type="button" aria-label="Switch language">English</button>
-          <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر"><span id="themeIcon">☾</span></button>
-        </div>
+      </div>
+      <!-- أزرار اللغة والمظهر تبقى ظاهرة حتى عندما تكون قائمة الجوال مغلقة -->
+      <div class="nav-controls d-flex align-items-center gap-2">
+        <button class="btn btn-sm lang-btn" id="languageToggle" type="button" aria-label="Switch language">English</button>
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="تبديل المظهر"><span id="themeIcon">☾</span></button>
       </div>
     </div>
   </nav>
@@ -121,7 +122,7 @@
   <!-- Bootstrap JavaScript المحلي: القائمة المتنقلة والنوافذ المنبثقة -->
   <script src="assets/js/bootstrap.bundle.min.js"></script>
   <!-- JavaScript الخاص بالموقع: اللغة والثيم والتصفية والتحقق من النموذج -->
-  <script src="script.js?v=8"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>
 

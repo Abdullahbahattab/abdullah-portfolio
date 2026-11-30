@@ -1,4 +1,19 @@
 $(function () {
+  // فتح وإغلاق قائمة الجوال مباشرة؛ Bootstrap 4 لا يستخدم خصائص data-bs الخاصة بـ Bootstrap 5.
+  const menuToggle = document.querySelector('.menu-toggle');
+  const mainNav = document.querySelector('#mainNav');
+  if (menuToggle && mainNav) {
+    menuToggle.addEventListener('click', function () {
+      const isOpen = mainNav.classList.toggle('show');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    mainNav.querySelectorAll('.nav-link').forEach(function (link) {
+      link.addEventListener('click', function () {
+        mainNav.classList.remove('show');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
   // نصوص الواجهة باللغتين، ويجري تبديلها بزر اللغة من دون إعادة تحميل الصفحة.
   const translations = {
     ar: { brand:'عبدالله باحطاب',navAbout:'نبذة عني',navSkills:'المهارات',navProjects:'المشاريع',navContact:'تواصل معي',heroEyebrow:'طالب تقنية معلومات · جامعة العرب',heroHello:'مرحبًا، أنا',fullName:'عبدالله أحمد باحطاب',heroText:'طالب تقنية معلومات في جامعة العرب، مهتم بتطوير واجهات الويب وتصميم تجارب استخدام واضحة. أعمل على تنمية مهاراتي من خلال مشاريع تطبيقية باستخدام HTML وCSS وJavaScript.',seeWork:'تصفح الأعمال',contactMe:'تواصل معي',studentStatus:'طالب مستوى ثالث · العمر 22 عامًا',aboutKicker:'تعرف عليّ',aboutTitle:'نبذة عني',aboutText:'أنا عبدالله أحمد باحطاب، طالب تقنية معلومات في جامعة العرب بالمستوى الثالث. أهتم بتطوير الويب وبناء واجهات سهلة الاستخدام، وأسعى إلى توسيع معرفتي التقنية عبر التعلم والممارسة المستمرة.',factMajor:'تقنية معلومات',factUniversity:'جامعة العرب',factLevel:'المستوى الثالث',skillsKicker:'ما أتعلمه',skillsTitle:'المهارات التقنية',skillsLead:'تقنيات أستخدمها في بناء صفحات الويب التفاعلية والمتجاوبة.',skillHtml:'هيكلة صفحات الويب',skillCss:'تنسيق وتصميم الواجهات',skillJs:'إضافة التفاعل للصفحات',skillBootstrap:'تصميم متجاوب للشاشات',skillJquery:'تبسيط التفاعل مع الصفحة',projectsKicker:'أعمالي',projectsTitle:'المشاريع',filterAll:'الكل',filterWeb:'تطوير ويب',filterDesign:'تصميم واجهات',filterOther:'أخرى',projectPractice:'مشروع تدريبي',taskProjectTitle:'منظّم المهام اليومية',taskProjectSummary:'تطبيق بسيط لإضافة المهام اليومية وإنجازها وحذفها.',projectDetails:'التفاصيل',openProject:'فتح المشروع',contactKicker:'يسعدني تواصلك',contactTitle:'خلّنا نتواصل',contactLead:'لديك استفسار أو فرصة تعاون؟ أرسل لي رسالة وسأكون سعيدًا بالرد.',nameLabel:'الاسم',namePlaceholder:'اسمك الكامل',nameError:'يرجى إدخال اسم صحيح (حرفان على الأقل).',emailLabel:'البريد الإلكتروني',emailPlaceholder:'name@example.com',emailError:'يرجى إدخال بريد إلكتروني صحيح.',messageLabel:'الرسالة',messagePlaceholder:'اكتب رسالتك هنا...',messageError:'اكتب رسالة لا تقل عن 10 أحرف.',sendMessage:'إرسال الرسالة',formSuccess:'سيتم فتح تطبيق البريد لإكمال الإرسال.',formError:'تعذر إرسال الرسالة. تحقق من الرابط والاتصال ثم حاول مجددًا.',footerName:'عبدالله أحمد باحطاب',rights:'جميع الحقوق محفوظة'},
